@@ -1,0 +1,6 @@
+ipykernel
+matplotlib
+numpy
+pandas
+scikit-learn>=1.2
+seaborn
